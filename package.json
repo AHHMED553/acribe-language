@@ -1,0 +1,78 @@
+{
+  "name": "acribe",
+  "displayName": "Acribe",
+  "description": "Acribe programming language support with Run button",
+  "version": "0.0.1",
+  "publisher": "AhmedDev",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:acribe",
+    "onCommand:acribe.run"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "acribe",
+        "aliases": [
+          "Acribe",
+          "acribe"
+        ],
+        "extensions": [
+          ".ac"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "acribe",
+        "scopeName": "source.acribe",
+        "path": "./syntaxes/acribe.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "acribe.run",
+        "title": "Run Acribe File",
+        "icon": "$(play)"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "acribe.run",
+          "when": "resourceExtname == .ac",
+          "group": "navigation"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "acribe.run",
+          "when": "resourceExtname == .ac",
+          "group": "navigation"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "acribe.run",
+        "key": "f5",
+        "when": "resourceExtname == .ac"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "echo ready"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "18.x",
+    "typescript": "^5.3.0"
+  }
+}
