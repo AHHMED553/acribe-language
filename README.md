@@ -7,6 +7,7 @@ Acribe is a simple programming language similar to Python.
 - Syntax highlighting for `.ac` files
 - Run button to execute Acribe files
 - Basic interpreter support
+- open source (https://github.com/AHHMED553/acribe-language.git)
 
 ## How to use
 

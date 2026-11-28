@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-Acribe Interpreter - نسخة مطورة
-تدعم: المتغيرات، الطباعة، الشروط، الحلقات، الدوال، و GUI بسيط
-"""
-
 import sys
 import re
 import tkinter as tk
